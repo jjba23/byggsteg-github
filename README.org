@@ -6,7 +6,7 @@
 #+options: toc:nil num:nil
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="https://jointhefreeworld.org/static/css/jointhefreeworld.css" />
 
-[[https://jointhefreeworld.org/ggg/dist/shell-bash.svg]] [[https://img.shields.io/badge/license-MIT-blue.svg]] [[https://img.shields.io/badge/CI-GitHub%20%7C%20Byggsteg-2ea44f.svg]]
+[[./badges/shell-bash.svg]] [[./badges/license-mit.svg]] [[./badges/byggsteg-github.svg]]
 
 #+attr_html: :width 160 :alt Byggsteg GitHub logo
 [[file:logo.svg]]
